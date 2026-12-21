@@ -1,6 +1,6 @@
 # Detecção de Fraude em Cartão de Crédito com Python, XGBoost e SHAP
 
-Projeto completo de Ciência de Dados aplicada a serviços financeiros para **detectar fraudes em transações reais de cartão de crédito** — um cenário de desbalanceamento extremo no qual **apenas 0,17% das transações são fraudulentas** e a acurácia convencional engana completamente.
+Projeto completo de Ciência de Dados aplicada a serviços financeiros para **detectar fraudes em transações reais de cartão de crédito**, um cenário de desbalanceamento extremo no qual **apenas 0,17% das transações são fraudulentas** e a acurácia convencional engana completamente.
 
 Todo o fluxo está organizado em **cinco passos reproduzíveis** em um único notebook ([`notebooks/deteccao_fraude_cartao_credito.ipynb`](notebooks/deteccao_fraude_cartao_credito.ipynb)), com o dataset público carregado diretamente pelo link oficial, sem necessidade de downloads manuais.
 
