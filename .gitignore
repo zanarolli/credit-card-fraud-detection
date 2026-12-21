@@ -1,0 +1,21 @@
+# Python & ambientes virtuais
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Dados em cache local (o notebook carrega diretamente do link público)
+data/
+*.csv
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
